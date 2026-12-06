@@ -39,6 +39,12 @@ Es un prototipo inicial. Todavía no se ha validado en todas las combinaciones d
 - [Código de conducta](CODE_OF_CONDUCT.md)
 - [Política de seguridad](SECURITY.md)
 - [Historial de cambios](CHANGELOG.md)
+- [Carta del proyecto](docs/PROJECT_CHARTER.md)
+- [Arquitectura del proyecto](docs/ARCHITECTURE.md)
+- [Estándares de desarrollo](docs/DEVELOPMENT_STANDARDS.md)
+- [Estrategia de pruebas](docs/TESTING_STRATEGY.md)
+- [Hoja de ruta](docs/ROADMAP.md)
+- [Plantilla de especificación de módulos](docs/MODULE_TEMPLATE.md)
 
 ## Estado del proyecto
 
