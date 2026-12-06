@@ -44,6 +44,12 @@ Start with a disposable test model. Do not run unvalidated scripts on production
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security policy](SECURITY.md)
 - [Changelog](CHANGELOG.md)
+- [Project charter](docs/PROJECT_CHARTER.md)
+- [Architecture overview](docs/ARCHITECTURE.md)
+- [Development standards](docs/DEVELOPMENT_STANDARDS.md)
+- [Testing strategy](docs/TESTING_STRATEGY.md)
+- [Project roadmap](docs/ROADMAP.md)
+- [Module specification template](docs/MODULE_TEMPLATE.md)
 
 ## Español
 
