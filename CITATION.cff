@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use OpenBIM Toolkit, please cite the repository."
+title: "OpenBIM Toolkit"
+type: software
+authors:
+  - family-names: "Martínez Garay"
+    given-names: "Cristian"
+repository-code: "https://github.com/martinezgchrist/openbim-toolkit"
+license: MIT
+abstract: "Open-source BIM automation tools for Autodesk Revit using Dynamo and Python."
