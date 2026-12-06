@@ -58,6 +58,10 @@ El resumen incluye los conteos de cada estado, los elementos omitidos y las entr
 - Las excepciones se capturan por cada combinación de elemento y parámetro para evitar que un fallo detenga las demás comprobaciones. Esto no sustituye las pruebas de integración.
 - Realiza las pruebas en un modelo descartable antes de utilizar los resultados en entregables de producción.
 
+## Registro de validación
+
+Registra cada entorno real de prueba Revit/Dynamo y sus resultados observados en el [Registro de validación](../../../docs/VALIDATION_LOG.md). El estado actual de integración es pendiente de prueba.
+
 ## Solución de problemas
 
 | Síntoma | Revisión recomendada |
