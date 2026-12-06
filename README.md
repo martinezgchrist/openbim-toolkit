@@ -48,6 +48,7 @@ Start with a disposable test model. Do not run unvalidated scripts on production
 - [Architecture overview](docs/ARCHITECTURE.md)
 - [Development standards](docs/DEVELOPMENT_STANDARDS.md)
 - [Testing strategy](docs/TESTING_STRATEGY.md)
+- [Validation log](docs/VALIDATION_LOG.md)
 - [Project roadmap](docs/ROADMAP.md)
 - [Module specification template](docs/MODULE_TEMPLATE.md)
 
