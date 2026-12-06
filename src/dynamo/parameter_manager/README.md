@@ -58,6 +58,10 @@ The summary includes counts for each status, skipped elements, and invalid param
 - Exceptions are captured per element/parameter pair so one failed check does not stop the remaining checks. This does not replace integration testing.
 - Test on a disposable model before using results in production deliverables.
 
+## Validation record
+
+Record each real Revit/Dynamo test environment and its observed outcomes in the [Validation Log](../../../docs/VALIDATION_LOG.md). The current integration status is not tested.
+
 ## Troubleshooting
 
 | Symptom | Check |
