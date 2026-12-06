@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a practical BIM automation improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: What repetitive or error-prone BIM task should this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe desired behavior and expected inputs/outputs.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Revit/Dynamo environment
+      description: Include versions if known.
