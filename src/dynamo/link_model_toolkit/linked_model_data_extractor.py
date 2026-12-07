@@ -8,13 +8,17 @@
 # OUT: plain Python dictionaries/lists. No model changes are made.
 
 import clr
+clr.AddReference("RevitServices")
+from RevitServices.Persistence import DocumentManager
+
+doc = DocumentManager.Instance.CurrentDBDocument
+
 clr.AddReference("RevitAPI")
 from Autodesk.Revit.DB import (
     FilteredElementCollector, RevitLinkInstance, StorageType,
     ElementId
 )
 
-doc = Document
 include_type_parameters = bool(IN[1]) if len(IN) > 1 and IN[1] is not None else False
 
 
