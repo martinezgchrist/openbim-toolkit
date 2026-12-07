@@ -8,10 +8,14 @@
 # Use the host link instance identity together with linked UniqueId.
 
 import clr
+clr.AddReference("RevitServices")
+from RevitServices.Persistence import DocumentManager
+
+doc = DocumentManager.Instance.CurrentDBDocument
+
 clr.AddReference("RevitAPI")
 from Autodesk.Revit.DB import FilteredElementCollector, RevitLinkInstance
 
-doc = Document
 
 
 def as_list(value):
