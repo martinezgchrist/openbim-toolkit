@@ -15,6 +15,10 @@ OpenBIM Toolkit is a community-driven collection of practical, reusable automati
 - **Documentation:** support repeatable documentation workflows.
 - **Model Utilities:** provide focused model-management helpers.
 
+### Linked Model Toolkit
+
+A new Dynamo routine set is available for linked-model parameter extraction, identifier mapping, and geometry-derived quantities. See the [English guide](src/dynamo/link_model_toolkit/README.md) and [guía en español](src/dynamo/link_model_toolkit/README_ES.md). These routines are read-only prototypes; Revit/Dynamo integration validation is pending.
+
 ### First tool: Parameter Checker
 
 The first prototype is located at [parameter_checker.py](src/dynamo/parameter_manager/parameter_checker.py). It checks selected elements against parameter names and reports `OK`, `EMPTY`, or `MISSING`.
@@ -62,6 +66,10 @@ OpenBIM Toolkit es una colección comunitaria de herramientas de automatización
 - **Quantity Takeoff:** preparar exportaciones estructuradas de metrados.
 - **Documentation:** facilitar flujos repetibles de documentación.
 - **Model Utilities:** ofrecer utilidades específicas para gestionar modelos.
+
+### Linked Model Toolkit
+
+Se incorpora un conjunto de rutinas Dynamo para extraer parámetros de modelos vinculados, mapear identificadores y obtener métricas geométricas. Consulta la [guía en inglés](src/dynamo/link_model_toolkit/README.md) y la [guía en español](src/dynamo/link_model_toolkit/README_ES.md). Son prototipos de solo lectura; la validación Revit/Dynamo está pendiente.
 
 ### Primera herramienta: Parameter Checker
 
