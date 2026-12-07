@@ -8,13 +8,17 @@
 #      IDs, and category totals. Read-only.
 
 import clr
+clr.AddReference("RevitServices")
+from RevitServices.Persistence import DocumentManager
+
+doc = DocumentManager.Instance.CurrentDBDocument
+
 clr.AddReference("RevitAPI")
 from Autodesk.Revit.DB import (
     FilteredElementCollector, RevitLinkInstance, Options,
     ViewDetailLevel, Solid, GeometryInstance, LocationCurve
 )
 
-doc = Document
 
 
 def as_list(value):
